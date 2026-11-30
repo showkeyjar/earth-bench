@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:59:16.049128+08:00",
+  "generated_at": "2026-11-30T08:12:55.142189+08:00",
   "keep_days": 14,
   "total_verified": 55,
   "tp": 0,
@@ -11,23 +11,12 @@
   "recall": null,
   "f1": null,
   "by_category": {
-    "fire": {
-      "tp": 0,
-      "fp": 22,
-      "fn": 0,
-      "tn": 33,
-      "total": 55,
-      "verified": 55,
-      "accuracy": 0.6,
-      "precision": 0.0,
-      "recall": null
-    },
     "flood": {
       "tp": 0,
       "fp": 0,
       "fn": 0,
       "tn": 0,
-      "total": 55,
+      "total": 60,
       "verified": 0,
       "accuracy": null,
       "precision": null,
@@ -38,7 +27,7 @@
       "fp": 0,
       "fn": 0,
       "tn": 0,
-      "total": 55,
+      "total": 60,
       "verified": 0,
       "accuracy": null,
       "precision": null,
@@ -49,23 +38,25 @@
       "fp": 0,
       "fn": 0,
       "tn": 0,
-      "total": 55,
+      "total": 60,
       "verified": 0,
       "accuracy": null,
       "precision": null,
       "recall": null
+    },
+    "fire": {
+      "tp": 0,
+      "fp": 22,
+      "fn": 0,
+      "tn": 33,
+      "total": 55,
+      "verified": 55,
+      "accuracy": 0.6,
+      "precision": 0.0,
+      "recall": null
     }
   },
   "daily_trend": [
-    {
-      "date": "2026-11-16",
-      "verified": 5,
-      "tp": 0,
-      "fp": 2,
-      "fn": 0,
-      "tn": 3,
-      "accuracy": 0.6
-    },
     {
       "date": "2026-11-18",
       "verified": 5,
@@ -158,6 +149,15 @@
     },
     {
       "date": "2026-11-28",
+      "verified": 5,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "tn": 3,
+      "accuracy": 0.6
+    },
+    {
+      "date": "2026-11-29",
       "verified": 0,
       "tp": 0,
       "fp": 0,
