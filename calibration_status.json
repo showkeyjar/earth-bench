@@ -1,6 +1,6 @@
 {
   "status": "no_change",
-  "files_used": 12,
+  "files_used": 13,
   "lookback_days": 14,
   "current_thresholds": {
     "fire": 0.65,
@@ -16,20 +16,20 @@
   },
   "adjustments": [
     {
-      "timestamp": "2026-11-30T08:12:59.659750+08:00",
+      "timestamp": "2026-12-01T08:13:09.051234+08:00",
       "category": "fire",
       "old_value": 0.65,
       "new_value": 0.65,
       "adjustment": 0.0,
       "action": "adjust",
-      "reason": "fp=22, fn=0, tn=33, tp=0 | error_diff=22 -> up",
+      "reason": "fp=24, fn=0, tn=36, tp=0 | error_diff=24 -> up",
       "stats": {
         "tp": 0,
-        "fp": 22,
+        "fp": 24,
         "fn": 0,
-        "tn": 33
+        "tn": 36
       },
-      "verification_files_used": 12,
+      "verification_files_used": 13,
       "lookback_days": 14
     },
     {
@@ -75,5 +75,5 @@
       }
     }
   ],
-  "calibrated_at": "2026-11-30T08:12:59.659807+08:00"
+  "calibrated_at": "2026-12-01T08:13:09.051294+08:00"
 }
