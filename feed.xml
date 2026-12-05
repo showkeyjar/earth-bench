@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>EarthBench Alerts</title>
+  <subtitle>Environmental Risk Decision Intelligence</subtitle>
+  <link href="https://earthbench.io/feed.xml" rel="self"/>
+  <link href="https://earthbench.io"/>
+  <updated>2026-12-06T03:48:28+08:00</updated>
+  <id>tag:earthbench.io,2026:</id>
+  <generator>EarthBench Pipeline v0.3.0</generator>
+
+  <entry>
+    <title>EarthBench Alert: Drought in Kunming-Yunnan</title>
+    <link href="/reports/20261206/drought-l1-severe-spi" rel="alternate"/>
+    <id>tag:earthbench.io,2026-12-05T19:48:28.956674+00:00</id>
+    <published>2026-12-05T19:48:28.956674+00:00</published>
+    <summary>DroughtAlert: SPI=0.00, Palmer=0.00, 湿度=92.0%, 月降雨=2.1mm, NDVI=0.00, 风险分=0.465</summary>
+  </entry>
+
+  <entry>
+    <title>EarthBench Alert: Drought in Harbin-Heilongjiang</title>
+    <link href="/reports/20261206/drought-l2-borderline-spi" rel="alternate"/>
+    <id>tag:earthbench.io,2026-12-05T19:48:28.956747+00:00</id>
+    <published>2026-12-05T19:48:28.956747+00:00</published>
+    <summary>DroughtAlert: SPI=0.00, Palmer=0.00, 湿度=79.0%, 月降雨=0.0mm, NDVI=0.00, 风险分=0.500</summary>
+  </entry>
+
+  <entry>
+    <title>EarthBench Alert: Drought in Urumqi-Xinjiang</title>
+    <link href="/reports/20261206/drought-l3-palmerspi-conflict" rel="alternate"/>
+    <id>tag:earthbench.io,2026-12-05T19:48:28.956781+00:00</id>
+    <published>2026-12-05T19:48:28.956781+00:00</published>
+    <summary>DroughtAlert: SPI=0.00, Palmer=0.00, 湿度=91.0%, 月降雨=0.0mm, NDVI=0.00, 风险分=0.500</summary>
+  </entry>
+
+  <entry>
+    <title>EarthBench Alert: Drought in Taiyuan-Shanxi</title>
+    <link href="/reports/20261206/drought-l4-spir-declining" rel="alternate"/>
+    <id>tag:earthbench.io,2026-12-05T19:48:28.956814+00:00</id>
+    <published>2026-12-05T19:48:28.956814+00:00</published>
+    <summary>DroughtAlert: SPI=0.00, Palmer=0.00, 湿度=47.0%, 月降雨=1.7mm, NDVI=0.00, 风险分=0.472</summary>
+  </entry>
+</feed>
