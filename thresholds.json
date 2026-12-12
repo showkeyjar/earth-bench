@@ -1,0 +1,10 @@
+{
+  "thresholds": {
+    "fire": 0.65,
+    "flood": 0.35,
+    "drought": 0.65,
+    "heat": 0.25
+  },
+  "updated_at": "2026-12-12T21:37:06.900377+08:00",
+  "version": 244
+}
