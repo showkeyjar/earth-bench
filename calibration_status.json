@@ -16,18 +16,18 @@
   },
   "adjustments": [
     {
-      "timestamp": "2026-12-19T10:12:25.331530+08:00",
+      "timestamp": "2026-12-20T10:48:58.570215+08:00",
       "category": "fire",
       "old_value": 0.65,
       "new_value": 0.65,
       "adjustment": 0.0,
       "action": "adjust",
-      "reason": "fp=6, fn=0, tn=9, tp=0 | error_diff=6 -> up",
+      "reason": "fp=8, fn=0, tn=12, tp=0 | error_diff=8 -> up",
       "stats": {
         "tp": 0,
-        "fp": 6,
+        "fp": 8,
         "fn": 0,
-        "tn": 9
+        "tn": 12
       },
       "verification_files_used": 6,
       "lookback_days": 14
@@ -75,5 +75,5 @@
       }
     }
   ],
-  "calibrated_at": "2026-12-19T10:12:25.331598+08:00"
+  "calibrated_at": "2026-12-20T10:48:58.570267+08:00"
 }

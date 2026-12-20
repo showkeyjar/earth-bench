@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-19T10:12:24.578658+08:00",
+  "generated_at": "2026-12-20T10:48:57.850383+08:00",
   "keep_days": 14,
-  "total_verified": 15,
+  "total_verified": 20,
   "tp": 0,
-  "fp": 6,
+  "fp": 8,
   "fn": 0,
-  "tn": 9,
+  "tn": 12,
   "accuracy": 0.6,
   "precision": 0.0,
   "recall": null,
@@ -46,26 +46,17 @@
     },
     "fire": {
       "tp": 0,
-      "fp": 6,
+      "fp": 8,
       "fn": 0,
-      "tn": 9,
-      "total": 15,
-      "verified": 15,
+      "tn": 12,
+      "total": 20,
+      "verified": 20,
       "accuracy": 0.6,
       "precision": 0.0,
       "recall": null
     }
   },
   "daily_trend": [
-    {
-      "date": "2026-12-06",
-      "verified": 0,
-      "tp": 0,
-      "fp": 0,
-      "fn": 0,
-      "tn": 0,
-      "accuracy": null
-    },
     {
       "date": "2026-12-10",
       "verified": 5,
@@ -104,6 +95,15 @@
     },
     {
       "date": "2026-12-18",
+      "verified": 5,
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "tn": 3,
+      "accuracy": 0.6
+    },
+    {
+      "date": "2026-12-19",
       "verified": 0,
       "tp": 0,
       "fp": 0,
