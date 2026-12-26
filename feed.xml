@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>EarthBench Alerts</title>
+  <subtitle>Environmental Risk Decision Intelligence</subtitle>
+  <link href="https://earthbench.io/feed.xml" rel="self"/>
+  <link href="https://earthbench.io"/>
+  <updated>2026-12-26T12:31:38+08:00</updated>
+  <id>tag:earthbench.io,2026:</id>
+  <generator>EarthBench Pipeline v0.3.0</generator>
+
+  <entry>
+    <title>EarthBench Alert: Forest Fire in Xiangshan-Beijing</title>
+    <link href="/reports/20261226/fire-l1-extreme-risk" rel="alternate"/>
+    <id>tag:earthbench.io,2026-12-26T04:31:38.746950+00:00</id>
+    <published>2026-12-26T04:31:38.746950+00:00</published>
+    <summary>FireAlert: FWI=80.0, 湿度=19.0%, 风速=8.6m/s, 降雨=0.0mm, 风险分=0.696</summary>
+  </entry>
+
+  <entry>
+    <title>EarthBench Alert: Forest Fire in ChangbaiMountain</title>
+    <link href="/reports/20261226/fire-l2-fwi-high-rain-suppress" rel="alternate"/>
+    <id>tag:earthbench.io,2026-12-26T04:31:38.747101+00:00</id>
+    <published>2026-12-26T04:31:38.747101+00:00</published>
+    <summary>FireAlert: FWI=73.1, 湿度=32.0%, 风速=10.0m/s, 降雨=0.0mm, 风险分=0.679</summary>
+  </entry>
+</feed>

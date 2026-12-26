@@ -1,0 +1,82 @@
+{
+  "status": "calibrated",
+  "files_used": 12,
+  "lookback_days": 14,
+  "current_thresholds": {
+    "fire": 0.65,
+    "flood": 0.34,
+    "drought": 0.62,
+    "heat": 0.25
+  },
+  "new_thresholds": {
+    "fire": 0.65,
+    "flood": 0.37,
+    "drought": 0.59,
+    "heat": 0.25
+  },
+  "adjustments": [
+    {
+      "category": "fire",
+      "old_value": 0.65,
+      "new_value": 0.65,
+      "adjustment": 0.0,
+      "action": "skip",
+      "reason": "insufficient_samples (0 < 3)",
+      "stats": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 0
+      }
+    },
+    {
+      "timestamp": "2026-12-26T12:31:42.201403+08:00",
+      "category": "flood",
+      "old_value": 0.34,
+      "new_value": 0.37,
+      "adjustment": 0.03,
+      "action": "adjust",
+      "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+      "stats": {
+        "tp": 0,
+        "fp": 1,
+        "fn": 0,
+        "tn": 47
+      },
+      "verification_files_used": 12,
+      "lookback_days": 14
+    },
+    {
+      "timestamp": "2026-12-26T12:31:42.201425+08:00",
+      "category": "drought",
+      "old_value": 0.62,
+      "new_value": 0.59,
+      "adjustment": -0.03,
+      "action": "adjust",
+      "reason": "fp=0, fn=1, tn=59, tp=0 | error_diff=-1 -> down",
+      "stats": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 1,
+        "tn": 59
+      },
+      "verification_files_used": 12,
+      "lookback_days": 14
+    },
+    {
+      "category": "heat",
+      "old_value": 0.25,
+      "new_value": 0.25,
+      "adjustment": 0.0,
+      "action": "skip",
+      "reason": "no_errors (perfect)",
+      "stats": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 0,
+        "tn": 48
+      }
+    }
+  ],
+  "calibrated_at": "2026-12-26T12:31:42.203471+08:00"
+}
