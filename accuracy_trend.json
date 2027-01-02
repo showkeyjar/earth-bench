@@ -1,22 +1,33 @@
 {
-  "generated_at": "2026-12-20T10:48:57.850383+08:00",
+  "generated_at": "2027-01-02T09:47:43.491748+08:00",
   "keep_days": 14,
-  "total_verified": 20,
+  "total_verified": 5,
   "tp": 0,
-  "fp": 8,
+  "fp": 2,
   "fn": 0,
-  "tn": 12,
+  "tn": 3,
   "accuracy": 0.6,
   "precision": 0.0,
   "recall": null,
   "f1": null,
   "by_category": {
+    "fire": {
+      "tp": 0,
+      "fp": 2,
+      "fn": 0,
+      "tn": 3,
+      "total": 5,
+      "verified": 5,
+      "accuracy": 0.6,
+      "precision": 0.0,
+      "recall": null
+    },
     "flood": {
       "tp": 0,
       "fp": 0,
       "fn": 0,
       "tn": 0,
-      "total": 25,
+      "total": 5,
       "verified": 0,
       "accuracy": null,
       "precision": null,
@@ -27,7 +38,7 @@
       "fp": 0,
       "fn": 0,
       "tn": 0,
-      "total": 25,
+      "total": 5,
       "verified": 0,
       "accuracy": null,
       "precision": null,
@@ -38,27 +49,16 @@
       "fp": 0,
       "fn": 0,
       "tn": 0,
-      "total": 25,
+      "total": 5,
       "verified": 0,
       "accuracy": null,
       "precision": null,
-      "recall": null
-    },
-    "fire": {
-      "tp": 0,
-      "fp": 8,
-      "fn": 0,
-      "tn": 12,
-      "total": 20,
-      "verified": 20,
-      "accuracy": 0.6,
-      "precision": 0.0,
       "recall": null
     }
   },
   "daily_trend": [
     {
-      "date": "2026-12-10",
+      "date": "2026-12-25",
       "verified": 5,
       "tp": 0,
       "fp": 2,
@@ -67,43 +67,7 @@
       "accuracy": 0.6
     },
     {
-      "date": "2026-12-11",
-      "verified": 5,
-      "tp": 0,
-      "fp": 2,
-      "fn": 0,
-      "tn": 3,
-      "accuracy": 0.6
-    },
-    {
-      "date": "2026-12-12",
-      "verified": 0,
-      "tp": 0,
-      "fp": 0,
-      "fn": 0,
-      "tn": 0,
-      "accuracy": null
-    },
-    {
-      "date": "2026-12-16",
-      "verified": 5,
-      "tp": 0,
-      "fp": 2,
-      "fn": 0,
-      "tn": 3,
-      "accuracy": 0.6
-    },
-    {
-      "date": "2026-12-18",
-      "verified": 5,
-      "tp": 0,
-      "fp": 2,
-      "fn": 0,
-      "tn": 3,
-      "accuracy": 0.6
-    },
-    {
-      "date": "2026-12-19",
+      "date": "2026-12-27",
       "verified": 0,
       "tp": 0,
       "fp": 0,
