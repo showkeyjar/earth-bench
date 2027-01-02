@@ -1,0 +1,512 @@
+[
+  {
+    "timestamp": "2026-12-25T02:14:26.669588+08:00",
+    "category": "flood",
+    "old_value": 0.25,
+    "new_value": 0.28,
+    "adjustment": 0.03,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-25T12:34:49.411156+08:00",
+    "category": "flood",
+    "old_value": 0.28,
+    "new_value": 0.31,
+    "adjustment": 0.03,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-26T02:15:21.272484+08:00",
+    "category": "flood",
+    "old_value": 0.31,
+    "new_value": 0.34,
+    "adjustment": 0.03,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-26T02:15:21.272501+08:00",
+    "category": "drought",
+    "old_value": 0.65,
+    "new_value": 0.62,
+    "adjustment": -0.03,
+    "action": "adjust",
+    "reason": "fp=0, fn=1, tn=59, tp=0 | error_diff=-1 -> down",
+    "stats": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "tn": 59
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-26T12:31:42.201403+08:00",
+    "category": "flood",
+    "old_value": 0.34,
+    "new_value": 0.37,
+    "adjustment": 0.03,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-26T12:31:42.201425+08:00",
+    "category": "drought",
+    "old_value": 0.62,
+    "new_value": 0.59,
+    "adjustment": -0.03,
+    "action": "adjust",
+    "reason": "fp=0, fn=1, tn=59, tp=0 | error_diff=-1 -> down",
+    "stats": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 1,
+      "tn": 59
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-27T01:15:48.669195+08:00",
+    "category": "flood",
+    "old_value": 0.37,
+    "new_value": 0.4,
+    "adjustment": 0.03,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-27T01:15:48.669219+08:00",
+    "category": "drought",
+    "old_value": 0.59,
+    "new_value": 0.56,
+    "adjustment": -0.03,
+    "action": "adjust",
+    "reason": "fp=0, fn=2, tn=58, tp=0 | error_diff=-2 -> down",
+    "stats": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "tn": 58
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-27T12:13:15.043335+08:00",
+    "category": "flood",
+    "old_value": 0.4,
+    "new_value": 0.43,
+    "adjustment": 0.03,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-27T12:13:15.043349+08:00",
+    "category": "drought",
+    "old_value": 0.56,
+    "new_value": 0.53,
+    "adjustment": -0.03,
+    "action": "adjust",
+    "reason": "fp=0, fn=2, tn=58, tp=0 | error_diff=-2 -> down",
+    "stats": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 2,
+      "tn": 58
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-28T01:44:17.749446+08:00",
+    "category": "flood",
+    "old_value": 0.43,
+    "new_value": 0.46,
+    "adjustment": 0.03,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-28T01:44:17.749462+08:00",
+    "category": "drought",
+    "old_value": 0.53,
+    "new_value": 0.5,
+    "adjustment": -0.03,
+    "action": "adjust",
+    "reason": "fp=0, fn=3, tn=57, tp=0 | error_diff=-3 -> down",
+    "stats": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "tn": 57
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-28T12:42:31.888084+08:00",
+    "category": "flood",
+    "old_value": 0.46,
+    "new_value": 0.49,
+    "adjustment": 0.03,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-28T12:42:31.888099+08:00",
+    "category": "drought",
+    "old_value": 0.5,
+    "new_value": 0.47,
+    "adjustment": -0.03,
+    "action": "adjust",
+    "reason": "fp=0, fn=3, tn=57, tp=0 | error_diff=-3 -> down",
+    "stats": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "tn": 57
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-29T05:56:11.236161+08:00",
+    "category": "flood",
+    "old_value": 0.49,
+    "new_value": 0.52,
+    "adjustment": 0.03,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-29T05:56:11.236176+08:00",
+    "category": "drought",
+    "old_value": 0.47,
+    "new_value": 0.44,
+    "adjustment": -0.03,
+    "action": "adjust",
+    "reason": "fp=0, fn=4, tn=56, tp=0 | error_diff=-4 -> down",
+    "stats": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "tn": 56
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-29T13:52:20.865743+08:00",
+    "category": "flood",
+    "old_value": 0.52,
+    "new_value": 0.55,
+    "adjustment": 0.03,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-29T13:52:20.865757+08:00",
+    "category": "drought",
+    "old_value": 0.44,
+    "new_value": 0.41,
+    "adjustment": -0.03,
+    "action": "adjust",
+    "reason": "fp=0, fn=4, tn=56, tp=0 | error_diff=-4 -> down",
+    "stats": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 4,
+      "tn": 56
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-30T03:33:20.880387+08:00",
+    "category": "flood",
+    "old_value": 0.55,
+    "new_value": 0.58,
+    "adjustment": 0.03,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-30T03:33:20.880400+08:00",
+    "category": "drought",
+    "old_value": 0.41,
+    "new_value": 0.4156,
+    "adjustment": 0.0056,
+    "action": "adjust",
+    "reason": "fp=5, fn=4, tn=51, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 5,
+      "fn": 4,
+      "tn": 51
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-30T12:52:42.977009+08:00",
+    "category": "flood",
+    "old_value": 0.58,
+    "new_value": 0.61,
+    "adjustment": 0.03,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-30T12:52:42.977026+08:00",
+    "category": "drought",
+    "old_value": 0.4156,
+    "new_value": 0.4212,
+    "adjustment": 0.0056,
+    "action": "adjust",
+    "reason": "fp=5, fn=4, tn=51, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 5,
+      "fn": 4,
+      "tn": 51
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-31T02:59:00.992390+08:00",
+    "category": "flood",
+    "old_value": 0.61,
+    "new_value": 0.64,
+    "adjustment": 0.03,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-31T02:59:00.992412+08:00",
+    "category": "drought",
+    "old_value": 0.4212,
+    "new_value": 0.4404,
+    "adjustment": 0.0192,
+    "action": "adjust",
+    "reason": "fp=9, fn=4, tn=47, tp=0 | error_diff=5 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 9,
+      "fn": 4,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-31T12:56:52.962713+08:00",
+    "category": "flood",
+    "old_value": 0.64,
+    "new_value": 0.65,
+    "adjustment": 0.01,
+    "action": "adjust",
+    "reason": "fp=1, fn=0, tn=47, tp=0 | error_diff=1 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 1,
+      "fn": 0,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2026-12-31T12:56:52.962729+08:00",
+    "category": "drought",
+    "old_value": 0.4404,
+    "new_value": 0.4596,
+    "adjustment": 0.0192,
+    "action": "adjust",
+    "reason": "fp=9, fn=4, tn=47, tp=0 | error_diff=5 -> up",
+    "stats": {
+      "tp": 0,
+      "fp": 9,
+      "fn": 4,
+      "tn": 47
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2027-01-01T03:27:18.015431+08:00",
+    "category": "drought",
+    "old_value": 0.4596,
+    "new_value": 0.4861,
+    "adjustment": 0.0265,
+    "action": "adjust",
+    "reason": "fp=13, fn=4, tn=42, tp=1 | error_diff=9 -> up",
+    "stats": {
+      "tp": 1,
+      "fp": 13,
+      "fn": 4,
+      "tn": 42
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2027-01-01T13:17:29.194217+08:00",
+    "category": "drought",
+    "old_value": 0.4861,
+    "new_value": 0.5126,
+    "adjustment": 0.0265,
+    "action": "adjust",
+    "reason": "fp=13, fn=4, tn=42, tp=1 | error_diff=9 -> up",
+    "stats": {
+      "tp": 1,
+      "fp": 13,
+      "fn": 4,
+      "tn": 42
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2027-01-02T03:23:08.107725+08:00",
+    "category": "drought",
+    "old_value": 0.5126,
+    "new_value": 0.5399,
+    "adjustment": 0.0273,
+    "action": "adjust",
+    "reason": "fp=17, fn=5, tn=37, tp=1 | error_diff=12 -> up",
+    "stats": {
+      "tp": 1,
+      "fp": 17,
+      "fn": 5,
+      "tn": 37
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  },
+  {
+    "timestamp": "2027-01-02T12:47:15.909474+08:00",
+    "category": "drought",
+    "old_value": 0.5399,
+    "new_value": 0.5672,
+    "adjustment": 0.0273,
+    "action": "adjust",
+    "reason": "fp=17, fn=5, tn=37, tp=1 | error_diff=12 -> up",
+    "stats": {
+      "tp": 1,
+      "fp": 17,
+      "fn": 5,
+      "tn": 37
+    },
+    "verification_files_used": 12,
+    "lookback_days": 14
+  }
+]
